@@ -2,7 +2,9 @@
 
 
 - 🌱 I’m currently learning on the Learn to Cloud program created by GPS.
-- 
+- 🔗 [Linkedin](https://www.linkedin.com/in/harleyhutton)
+- 🔗 [Portfolio](https://harleyhutton.com)
+
 <!--
 **hhbcca/hhbcca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
